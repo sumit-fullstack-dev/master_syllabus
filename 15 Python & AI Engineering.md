@@ -1,0 +1,109 @@
+15.1 Python Fundamentals
+- Python execution model.
+- Data types.
+- Lists, tuples, sets and dictionaries.
+- List comprehensions.
+- Functions.
+- Decorators.
+- Generators.
+- Iterators.
+- Context managers.
+- Exception handling.
+- Modules and packages.
+- Virtual environments.
+- Type hints.
+- Asyncio.
+- Threading vs multiprocessing.
+- GIL fundamentals.
+- Memory management.
+15.2 Python Backend Engineering
+- FastAPI.
+- Flask fundamentals.
+- REST APIs.
+- Pydantic.
+- Dependency injection.
+- Async endpoints.
+- Background tasks.
+- SQLAlchemy.
+- Alembic.
+- Pytest.
+- API authentication.
+- Python logging.
+- Uvicorn and ASGI.
+15.3 Artificial Intelligence Fundamentals
+- AI vs ML vs Deep Learning.
+- Supervised learning.
+- Unsupervised learning.
+- Neural networks.
+- Transformers.
+- Large Language Models.
+- Tokens.
+- Tokenization.
+- Context windows.
+- Embeddings.
+- Vector representations.
+- Semantic search.
+- Similarity search.
+15.4 LLM Engineering
+- OpenAI API.
+- Local LLMs.
+- Ollama.
+- Llama models.
+- Claude models.
+- Model inference.
+- Temperature.
+- Top-p.
+- Max tokens.
+- System prompts.
+- User prompts.
+- Prompt engineering.
+- Structured outputs.
+- Function calling.
+- Tool calling.
+- Streaming responses.
+15.5 RAG Engineering
+- Retrieval-Augmented Generation.
+- Document ingestion.
+- Document chunking.
+- Embedding generation.
+- Vector databases.
+- Chroma.
+- FAISS.
+- Pinecone.
+- Metadata filtering.
+- Similarity search.
+- Hybrid search.
+- Reranking.
+- Retrieval evaluation.
+- Hallucination reduction.
+- Context construction.
+15.6 AI Application Architecture
+- LangChain.
+- LangGraph.
+- Agent fundamentals.
+- Multi-agent systems.
+- Tool orchestration.
+- Memory management.
+- Workflow execution.
+- Guardrails.
+- Prompt versioning.
+- Model selection.
+- Model fallback.
+- Rate limiting.
+- Cost optimization.
+- LLM observability.
+- Evaluation and testing.
+- Human-in-the-loop.
+15.7 AI Production Engineering
+- Model serving.
+- GPU vs CPU inference.
+- Quantization.
+- Batching.
+- Caching.
+- Token usage tracking.
+- Latency monitoring.
+- Prompt injection defense.
+- PII protection.
+- Model versioning.
+- Deployment.
+- Scalability.

@@ -1,0 +1,53 @@
+12.1 Workflow Fundamentals
+- Workflow orchestration vs scheduling.
+- Batch vs streaming processing.
+- DAG fundamentals.
+- Tasks and dependencies.
+- Workflow state.
+- Task lifecycle.
+- Dependency management.
+- Scheduling.
+- Retries.
+- Timeouts.
+12.2 Apache Airflow
+- Airflow architecture.
+- Scheduler.
+- Webserver.
+- Metadata database.
+- Executor.
+- Worker.
+- DAG definition.
+- Operators.
+- Sensors.
+- Hooks.
+- XCom.
+- Variables.
+- Connections.
+- TaskFlow API.
+- Dynamic task mapping.
+12.3 Advanced Workflow Engineering
+- Task dependencies.
+- Backfills.
+- Catchup.
+- Data intervals.
+- Idempotent tasks.
+- Retry strategies.
+- Failure handling.
+- SLA monitoring.
+- Secrets management.
+- Distributed execution.
+- Kubernetes Executor.
+- Celery Executor.
+- DAG testing.
+- Workflow observability.
+12.4 Data Pipeline Design
+- ETL vs ELT.
+- Data ingestion.
+- Data transformation.
+- Data validation.
+- Data quality.
+- Incremental processing.
+- Data lineage.
+- Pipeline recovery.
+- Data lake integration.
+- Warehouse integration.

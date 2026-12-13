@@ -1,0 +1,65 @@
+11.1 Kafka Fundamentals
+- Event-driven architecture.
+- Kafka architecture.
+- Broker.
+- Topic.
+- Partition.
+- Offset.
+- Producer.
+- Consumer.
+- Consumer group.
+- Replication factor.
+- Leader and follower.
+- ISR.
+- ZooKeeper legacy architecture.
+- KRaft architecture.
+11.2 Producer Engineering
+- Producer configuration.
+- Acknowledgment levels.
+- Batching.
+- Compression.
+- Partitioning strategy.
+- Message keys.
+- Ordering guarantees.
+- Idempotent producer.
+- Retries.
+- Delivery semantics.
+11.3 Consumer Engineering
+- Consumer configuration.
+- Polling.
+- Offset management.
+- Auto vs manual commit.
+- Consumer lag.
+- Rebalancing.
+- Partition assignment.
+- Consumer concurrency.
+- Duplicate processing.
+- Idempotent consumers.
+11.4 Advanced Kafka
+- At-most-once delivery.
+- At-least-once delivery.
+- Exactly-once semantics and their boundaries.
+- Transactions.
+- Dead-letter topics.
+- Retry topics.
+- Schema Registry.
+- Avro.
+- Protobuf.
+- JSON Schema.
+- Kafka Streams.
+- Stream processing.
+- Compaction.
+- Retention.
+- MirrorMaker.
+- Kafka Connect.
+11.5 Spring Kafka
+- KafkaTemplate.
+- @KafkaListener.
+- ConsumerFactory.
+- ProducerFactory.
+- ConcurrentKafkaListenerContainerFactory.
+- Error handlers.
+- Retry configuration.
+- DLT handling.
+- Transactional messaging.
+- Monitoring consumer lag.

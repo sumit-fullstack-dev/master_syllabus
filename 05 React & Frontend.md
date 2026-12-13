@@ -1,0 +1,111 @@
+5.1 JavaScript Fundamentals
+- Execution context.
+- Call stack.
+- Hoisting.
+- Scope and closures.
+- Lexical environment.
+- var, let and const.
+- this keyword.
+- Prototype and inheritance.
+- Event bubbling and capturing.
+- Event delegation.
+- Promises.
+- async/await.
+- Event loop.
+- Microtask and macrotask queues.
+- Debouncing and throttling.
+- Shallow vs deep copy.
+- Immutability.
+- ES6+ features.
+5.2 TypeScript
+- Type annotations.
+- Interfaces vs types.
+- Union and intersection types.
+- Generics.
+- Utility types.
+- Type narrowing.
+- Enums.
+- Optional properties.
+- Strict mode.
+- Type guards.
+- API response typing.
+- Generic reusable components.
+5.3 React Fundamentals
+- JSX.
+- Functional components.
+- Props and state.
+- Component lifecycle.
+- Hooks.
+- useState.
+- useEffect.
+- useMemo.
+- useCallback.
+- useRef.
+- useContext.
+- Custom hooks.
+- Controlled vs uncontrolled components.
+- Conditional rendering.
+- List rendering and keys.
+- Component composition.
+5.4 Advanced React
+- Virtual DOM.
+- Reconciliation.
+- Fiber architecture.
+- Rendering lifecycle.
+- React.memo.
+- State management.
+- Context API.
+- Redux Toolkit.
+- Middleware.
+- Async thunks.
+- Server state vs client state.
+- React Query / TanStack Query.
+- Code splitting.
+- Lazy loading.
+- Suspense.
+- Error boundaries.
+- Concurrent rendering concepts.
+5.5 Frontend Performance
+- Re-render optimization.
+- Memoization.
+- Bundle optimization.
+- Tree shaking.
+- Dynamic imports.
+- Debouncing and throttling.
+- Virtualization.
+- Infinite scrolling.
+- Pagination.
+- Browser rendering.
+- Critical rendering path.
+- Core Web Vitals.
+- Network waterfall analysis.
+- Lighthouse.
+5.6 Frontend Architecture
+- Component-driven development.
+- Feature-based folder structure.
+- Design systems.
+- Reusable components.
+- Micro-frontends.
+- Routing.
+- Protected routes.
+- Role-based UI.
+- API integration.
+- Error boundaries.
+- Form validation.
+- Accessibility (WCAG).
+- Responsive design.
+- SSR, CSR and hydration.
+- Next.js fundamentals.
+5.7 Frontend Security and Testing
+- XSS.
+- CSRF.
+- Secure token storage.
+- Content Security Policy.
+- CORS.
+- Input sanitization.
+- React Testing Library.
+- Jest/Vitest.
+- Playwright.
+- Cypress.
+- Component testing.
+- E2E testing.

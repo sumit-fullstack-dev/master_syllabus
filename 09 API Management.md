@@ -1,0 +1,53 @@
+9.1 API Fundamentals
+- REST.
+- SOAP.
+- GraphQL.
+- gRPC.
+- WebSockets.
+- HTTP methods.
+- HTTP headers.
+- Status codes.
+- Request lifecycle.
+- API contracts.
+9.2 API Design
+- Resource modeling.
+- URI conventions.
+- Versioning.
+- Pagination.
+- Filtering.
+- Sorting.
+- Rate limiting.
+- Throttling.
+- Idempotency keys.
+- Backward compatibility.
+- API documentation.
+- OpenAPI specification.
+9.3 API Gateway
+- API Gateway architecture.
+- Routing.
+- Authentication.
+- Authorization.
+- Rate limiting.
+- Request transformation.
+- Response transformation.
+- Load balancing.
+- Circuit breaking.
+- API aggregation.
+- Gateway vs reverse proxy.
+- AWS API Gateway.
+- Kong.
+- NGINX.
+- Spring Cloud Gateway.
+9.4 Third-Party Integrations
+- Synchronous integration.
+- Asynchronous integration.
+- Webhooks.
+- Callback handling.
+- Retry strategy.
+- Timeout management.
+- Idempotency.
+- Data transformation.
+- Contract testing.
+- External API failure handling.
+- API security.
+- Integration monitoring.

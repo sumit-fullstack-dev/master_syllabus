@@ -1,0 +1,87 @@
+7.1 Security Fundamentals
+- CIA triad.
+- Authentication vs authorization.
+- Least privilege.
+- Zero trust.
+- Defense in depth.
+- Threat modeling.
+- OWASP Top 10.
+- Secure coding principles.
+- Security testing.
+- Vulnerability management.
+7.2 Cryptography
+- Symmetric encryption.
+- Asymmetric encryption.
+- AES.
+- RSA.
+- ECC.
+- Hashing.
+- SHA-256.
+- HMAC.
+- Digital signatures.
+- Encryption vs hashing.
+- Salting.
+- Key derivation.
+- Key rotation.
+- Public and private keys.
+7.3 TLS and Certificates
+- SSL vs TLS.
+- TLS handshake.
+- Certificate Authority.
+- Root and intermediate certificates.
+- X.509 certificates.
+- Public Key Infrastructure.
+- CSR generation.
+- Certificate signing.
+- Certificate chain validation.
+- Certificate expiration.
+- Certificate revocation.
+- CRL and OCSP.
+- Mutual TLS.
+- Java KeyStore.
+- TrustStore.
+- PEM, CRT, CER, P12 and JKS formats.
+- Certificate renewal automation.
+7.4 Application Security
+- SQL injection.
+- XSS.
+- CSRF.
+- SSRF.
+- IDOR.
+- Broken authentication.
+- Session management.
+- Secure cookies.
+- CORS.
+- CSP.
+- Rate limiting.
+- Input validation.
+- Output encoding.
+- Secrets management.
+7.5 Identity and Access Management
+- OAuth 2.0.
+- OpenID Connect.
+- JWT.
+- Access and refresh tokens.
+- Token expiration.
+- Token revocation.
+- RBAC.
+- ABAC.
+- SSO.
+- SAML.
+- LDAP.
+- Active Directory.
+- Identity providers.
+- Spring Security.
+- Method-level security.
+7.6 Enterprise Security Operations
+- HashiCorp Vault.
+- AWS Secrets Manager.
+- KMS.
+- HSM fundamentals.
+- Encryption at rest.
+- Encryption in transit.
+- Audit logging.
+- Security incident response.
+- Dependency vulnerability scanning.
+- SBOM.
+- SAST, DAST and SCA.

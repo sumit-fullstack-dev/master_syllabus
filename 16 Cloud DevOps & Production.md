@@ -1,0 +1,290 @@
+16.1 Linux and Networking for Developers
+Linux fundamentals
+- Linux architecture.
+- Kernel and shell.
+- File system hierarchy.
+- File and directory operations.
+- File permissions.
+- chmod, chown and chgrp.
+- Users and groups.
+- Environment variables.
+- Process management.
+- Threads and process IDs.
+- Signals.
+- Services and systemd.
+- Package management.
+- Disk and filesystem management.
+Essential Linux commands
+- ls, cd, pwd, cp, mv, rm.
+- cat, less, head, tail.
+- grep, find, awk, sed.
+- ps, top, htop.
+- kill, killall.
+- free, df, du.
+- chmod, chown.
+- curl, wget.
+- tar, gzip.
+- journalctl.
+- systemctl.
+- lsof.
+- strace.
+Linux troubleshooting
+- CPU utilization analysis.
+- Memory utilization.
+- Disk usage.
+- Disk I/O.
+- Process debugging.
+- Thread debugging.
+- File descriptor exhaustion.
+- Out-of-memory situations.
+- Log investigation.
+- Shell scripting.
+- Cron jobs.
+Networking commands
+- ping.
+- traceroute.
+- nslookup.
+- dig.
+- netstat.
+- ss.
+- ip.
+- iptables.
+- tcpdump.
+- curl.
+- openssl.
+- nc/netcat.
+Networking troubleshooting
+- DNS failures.
+- Connection refused.
+- Connection timeout.
+- Port availability.
+- Firewall issues.
+- TLS certificate issues.
+- Network latency.
+- Packet loss.
+- Routing issues.
+16.2 Docker and Container Fundamentals
+- Virtual machines vs containers.
+- Container architecture.
+- Docker Engine.
+- Docker daemon.
+- Docker client.
+- Images and containers.
+- Dockerfile.
+- Docker image layers.
+- Layer caching.
+- Build context.
+- Container lifecycle.
+- Volumes.
+- Bind mounts.
+- Container networking.
+- Bridge network.
+- Host network.
+- Docker Compose.
+- Multi-stage builds.
+- Image optimization.
+- Container registries.
+- Docker Hub.
+- AWS ECR.
+- Container security.
+- Non-root containers.
+- Image scanning.
+- Resource limits.
+- Container health checks.
+16.3 Kubernetes and Container Orchestration
+- Kubernetes architecture.
+- Control plane.
+- Worker nodes.
+- API Server.
+- Scheduler.
+- Controller Manager.
+- etcd.
+- Kubelet.
+- Kube-proxy.
+- Container runtime.
+Kubernetes workloads
+- Pods.
+- ReplicaSets.
+- Deployments.
+- StatefulSets.
+- DaemonSets.
+- Jobs.
+- CronJobs.
+Networking and configuration
+- Services.
+- ClusterIP.
+- NodePort.
+- LoadBalancer.
+- Ingress.
+- Ingress Controller.
+- ConfigMaps.
+- Secrets.
+- Namespaces.
+- Network Policies.
+- DNS inside Kubernetes.
+Storage
+- Persistent Volumes.
+- Persistent Volume Claims.
+- Storage Classes.
+- Stateful storage.
+- Volume mounts.
+Scaling and reliability
+- Horizontal Pod Autoscaler.
+- Vertical Pod Autoscaler.
+- Cluster Autoscaler.
+- Liveness probes.
+- Readiness probes.
+- Startup probes.
+- Resource requests.
+- Resource limits.
+- CPU throttling.
+- Memory limits.
+- OOMKilled.
+- Pod eviction.
+- Rolling deployments.
+- Rollbacks.
+- Self-healing.
+- Pod disruption budgets.
+Kubernetes troubleshooting
+- CrashLoopBackOff.
+- ImagePullBackOff.
+- Pending pods.
+- Failed scheduling.
+- Service connectivity.
+- DNS resolution.
+- Node failures.
+- Memory pressure.
+- CPU pressure.
+- Logs and events.
+- kubectl debugging.
+16.4 CI/CD Engineering
+- Continuous Integration.
+- Continuous Delivery.
+- Continuous Deployment.
+- Git workflow.
+- Git branching strategy.
+- Feature branches.
+- GitFlow.
+- Trunk-based development.
+- Pull requests.
+- Code review.
+- Build pipelines.
+- Automated testing.
+- Static code analysis.
+- Artifact management.
+- Artifact repositories.
+- Docker image publishing.
+- Deployment pipelines.
+- Environment management.
+- Approval gates.
+- Release management.
+Deployment strategies
+- Rolling deployment.
+- Blue-green deployment.
+- Canary deployment.
+- Recreate deployment.
+- Feature flags.
+- Progressive delivery.
+- Rollback strategy.
+- Zero-downtime deployment.
+CI/CD tools
+- Jenkins.
+- GitHub Actions.
+- GitLab CI/CD.
+- Argo CD.
+- Helm.
+- SonarQube.
+- Nexus.
+- JFrog Artifactory.
+16.5 Infrastructure as Code
+- Infrastructure as Code principles.
+- Terraform fundamentals.
+- Providers.
+- Resources.
+- Variables.
+- Outputs.
+- State files.
+- Remote state.
+- Modules.
+- Workspaces.
+- Terraform plan and apply.
+- State locking.
+- Drift detection.
+- Ansible fundamentals.
+- Configuration management.
+- Immutable infrastructure.
+16.6 AWS Cloud Engineering
+- AWS global infrastructure.
+- Regions and Availability Zones.
+- IAM.
+- VPC.
+- Subnets.
+- Route tables.
+- Internet Gateway.
+- NAT Gateway.
+- Security Groups.
+- Network ACLs.
+- EC2.
+- Auto Scaling Groups.
+- Elastic Load Balancing.
+- ALB vs NLB.
+- S3.
+- RDS.
+- Aurora.
+- DynamoDB.
+- ElastiCache.
+- SQS.
+- SNS.
+- EventBridge.
+- Lambda.
+- API Gateway.
+- ECR.
+- ECS.
+- EKS.
+- CloudWatch.
+- CloudTrail.
+- KMS.
+- Secrets Manager.
+- Route 53.
+- CloudFront.
+16.7 Observability and SRE
+- Centralized logging.
+- Metrics collection.
+- Distributed tracing.
+- OpenTelemetry.
+- Prometheus.
+- Grafana.
+- ELK.
+- Loki.
+- Jaeger.
+- Alerting.
+- Dashboards.
+- SLI.
+- SLO.
+- SLA.
+- Error budget.
+- Availability monitoring.
+- Latency monitoring.
+- Incident management.
+- Root cause analysis.
+- Postmortems.
+- Disaster recovery.
+- Backup strategy.
+- Recovery Time Objective (RTO).
+- Recovery Point Objective (RPO).
+- Chaos engineering.
+- Capacity planning.
+- Production readiness reviews.
+16.8 Production Engineering Scenarios
+- Application CPU reaches 95%.
+- JVM heap memory continuously increases.
+- Kubernetes pods repeatedly restart.
+- API latency suddenly increases.
+- Database connections are exhausted.
+- Kafka consumer lag grows.
+- Disk storage reaches 100%.
+- TLS certificate expires.
+- Deployment causes production failure.
+- Traffic suddenly increases 10 times.
+- Database becomes unavailable.
+- One microservice becomes unresponsive.

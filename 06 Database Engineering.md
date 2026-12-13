@@ -1,0 +1,90 @@
+6.1 Relational Database Fundamentals
+- RDBMS architecture.
+- Tables, rows and columns.
+- Primary and foreign keys.
+- Constraints.
+- Normalization.
+- 1NF, 2NF, 3NF and BCNF.
+- Denormalization.
+- Relationships.
+- Joins.
+- Subqueries.
+- CTEs.
+- Window functions.
+- Stored procedures.
+- Triggers.
+- Views.
+6.2 Advanced SQL
+- Query execution lifecycle.
+- Query optimizer.
+- Execution plans.
+- Index scan vs table scan.
+- Clustered vs non-clustered indexes.
+- B-Tree indexes.
+- Composite indexes.
+- Covering indexes.
+- Partial indexes.
+- Index selectivity.
+- Index cardinality.
+- Query optimization.
+- Slow query analysis.
+- Locking.
+- Deadlocks.
+6.3 Transaction and Concurrency
+- ACID.
+- Isolation levels.
+- Dirty reads.
+- Non-repeatable reads.
+- Phantom reads.
+- Lost updates.
+- MVCC.
+- Row-level locking.
+- Table-level locking.
+- Optimistic locking.
+- Pessimistic locking.
+- Transaction logs.
+- Write-ahead logging.
+6.4 Database Architecture
+- Primary-replica architecture.
+- Read replicas.
+- Replication lag.
+- Synchronous vs asynchronous replication.
+- Sharding.
+- Partitioning.
+- Horizontal vs vertical scaling.
+- Connection pooling.
+- Database failover.
+- Backup and recovery.
+- Point-in-time recovery.
+6.5 NoSQL Databases
+- SQL vs NoSQL.
+- Document databases.
+- Key-value stores.
+- Column-family databases.
+- Graph databases.
+- MongoDB.
+- Redis.
+- Neo4j.
+- Cassandra.
+- Data modeling.
+- Eventual consistency.
+- CAP theorem.
+- PACELC theorem.
+6.6 Redis and Caching
+- Cache-aside.
+- Read-through.
+- Write-through.
+- Write-behind.
+- Cache invalidation.
+- TTL.
+- Eviction policies.
+- LRU and LFU.
+- Cache stampede.
+- Cache penetration.
+- Cache avalanche.
+- Distributed caching.
+- Redis persistence.
+- Redis replication.
+- Redis Sentinel.
+- Redis Cluster.
+- Distributed locks

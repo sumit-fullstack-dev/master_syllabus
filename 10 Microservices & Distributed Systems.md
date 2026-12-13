@@ -1,0 +1,68 @@
+10.1 Microservices Fundamentals
+- Monolith vs microservices.
+- Modular monolith.
+- Microservices principles.
+- Service boundaries.
+- Bounded contexts.
+- Domain-driven design.
+- Database per service.
+- Independent deployment.
+- Service ownership.
+- Service decomposition.
+10.2 Service Communication
+- Synchronous communication.
+- Asynchronous communication.
+- REST communication.
+- gRPC communication.
+- Message brokers.
+- Service discovery.
+- Eureka.
+- Consul.
+- API Gateway.
+- Load balancing.
+- Client-side vs server-side discovery.
+10.3 Distributed Systems Fundamentals
+- CAP theorem.
+- PACELC.
+- Strong consistency.
+- Eventual consistency.
+- Causal consistency.
+- Distributed transactions.
+- Network partitions.
+- Partial failures.
+- Clock synchronization.
+- Logical clocks.
+- Consensus fundamentals.
+- Leader election.
+- Quorum.
+- Replication.
+- Fault tolerance.
+10.4 Distributed Patterns
+- Saga pattern.
+- Choreography.
+- Orchestration.
+- Outbox pattern.
+- Inbox pattern.
+- CQRS.
+- Event sourcing.
+- Strangler pattern.
+- API composition.
+- Bulkhead.
+- Circuit breaker.
+- Retry.
+- Timeout.
+- Rate limiter.
+- Idempotent consumer.
+- Distributed locks.
+10.5 Resilience Engineering
+- Resilience4j.
+- Retry configuration.
+- Circuit breaker states.
+- Bulkhead isolation.
+- Fallback mechanisms.
+- Graceful degradation.
+- Backpressure.
+- Failure isolation.
+- Health checks.
+- Chaos engineering.
+- Fault injection.

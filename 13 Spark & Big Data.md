@@ -1,0 +1,54 @@
+13.1 Big Data Fundamentals
+- Volume, velocity and variety.
+- Batch processing.
+- Stream processing.
+- Distributed computing.
+- Data lake.
+- Data warehouse.
+- Data lakehouse.
+- ETL vs ELT.
+- Data partitioning.
+- Data formats.
+13.2 Apache Spark
+- Spark architecture.
+- Driver.
+- Executors.
+- Cluster manager.
+- Jobs.
+- Stages.
+- Tasks.
+- RDD.
+- DataFrame.
+- Dataset.
+- Transformations.
+- Actions.
+- Lazy evaluation.
+- DAG execution.
+- Narrow vs wide transformations.
+- Shuffle operations.
+13.3 Spark Performance
+- Partitioning.
+- Repartition vs coalesce.
+- Caching.
+- Persistence.
+- Broadcast joins.
+- Shuffle optimization.
+- Data skew.
+- Adaptive Query Execution.
+- Catalyst optimizer.
+- Tungsten execution engine.
+- Executor memory.
+- Garbage collection.
+- Spark UI analysis.
+13.4 Data Processing Ecosystem
+- PySpark.
+- Spark SQL.
+- Structured Streaming.
+- Delta Lake.
+- Parquet.
+- ORC.
+- Avro.
+- Hadoop fundamentals.
+- HDFS.
+- Hive.
+- Iceberg fundamentals.

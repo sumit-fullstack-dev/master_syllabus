@@ -1,0 +1,99 @@
+17.1 Complexity Analysis
+- Big O notation.
+- Time complexity.
+- Space complexity.
+- Best, average and worst cases.
+- Amortized complexity.
+- Recursion complexity.
+- Complexity analysis of collections.
+17.2 Arrays and Strings
+- Array traversal.
+- Two pointers.
+- Sliding window.
+- Prefix sums.
+- Kadane's algorithm.
+- Binary search.
+- Sorting.
+- String manipulation.
+- Frequency counting.
+- Subarray problems.
+- Matrix traversal.
+17.3 Linked Lists
+- Singly linked lists.
+- Doubly linked lists.
+- Circular linked lists.
+- Reversal.
+- Cycle detection.
+- Fast and slow pointers.
+- Merge sorted lists.
+- Middle node.
+- LRU cache implementation.
+17.4 Stack and Queue
+- Stack implementation.
+- Queue implementation.
+- Circular queue.
+- Deque.
+- Monotonic stack.
+- Monotonic queue.
+- Expression evaluation.
+- Parentheses validation.
+- Next greater element.
+17.5 Hashing
+- HashMap internals.
+- HashSet.
+- Collision handling.
+- Frequency maps.
+- Two Sum.
+- Group anagrams.
+- Subarray sum equals K.
+- Longest consecutive sequence.
+- Duplicate detection.
+17.6 Trees
+- Binary trees.
+- Binary search trees.
+- Tree traversal.
+- DFS.
+- BFS.
+- Height and depth.
+- Balanced trees.
+- Lowest common ancestor.
+- Tree serialization.
+- AVL trees.
+- Red-Black Trees.
+17.7 Heaps and Graphs
+- Min heap.
+- Max heap.
+- PriorityQueue.
+- Top K elements.
+- Graph representation.
+- BFS.
+- DFS.
+- Cycle detection.
+- Topological sorting.
+- Dijkstra.
+- Union-Find.
+- Minimum spanning tree.
+17.8 Dynamic Programming and Advanced Algorithms
+- Recursion.
+- Memoization.
+- Tabulation.
+- Fibonacci.
+- Knapsack.
+- Longest common subsequence.
+- Longest increasing subsequence.
+- Grid problems.
+- Greedy algorithms.
+- Backtracking.
+- Sliding window optimization.
+- Bit manipulation.
+17.9 Java Coding Interview Practice
+- Collections-based problems.
+- Java Streams.
+- HashMap-based problems.
+- Multithreading coding.
+- Thread-safe singleton.
+- Producer-consumer.
+- LRU cache.
+- Custom comparator.
+- Immutable class implementation.
+- Concurrent request processing.

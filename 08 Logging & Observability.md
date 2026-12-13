@@ -1,0 +1,66 @@
+8.1 Logging Fundamentals
+- Logging levels.
+- TRACE, DEBUG, INFO, WARN and ERROR.
+- Structured logging.
+- JSON logging.
+- Correlation IDs.
+- Request IDs.
+- MDC.
+- Centralized logging.
+- Log rotation.
+- Log retention.
+- Sensitive data masking.
+- Audit logs.
+8.2 Logging Technologies
+- SLF4J.
+- Logback.
+- Log4j2.
+- ELK stack.
+- Elasticsearch.
+- Logstash.
+- Kibana.
+- Fluent Bit.
+- Fluentd.
+- Loki.
+8.3 Monitoring
+- Infrastructure monitoring.
+- Application monitoring.
+- JVM monitoring.
+- CPU monitoring.
+- Memory monitoring.
+- Thread monitoring.
+- Database monitoring.
+- API latency.
+- Throughput.
+- Error rates.
+- Resource utilization.
+- Health checks.
+8.4 Metrics and Tracing
+- Metrics vs logs vs traces.
+- Distributed tracing.
+- Trace ID and span ID.
+- OpenTelemetry.
+- Prometheus.
+- Grafana.
+- Jaeger.
+- Zipkin.
+- Micrometer.
+- Instrumentation.
+- Trace propagation.
+- Sampling strategies.
+8.5 SRE Fundamentals
+- SLA.
+- SLO.
+- SLI.
+- Error budget.
+- Availability.
+- Reliability.
+- MTTR.
+- MTBF.
+- Incident severity.
+- On-call engineering.
+- Alert fatigue.
+- Alert thresholds.
+- Escalation policies.
+- Root cause analysis.
+- Blameless postmortems.
